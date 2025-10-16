@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLA OBI BLOCK INDUSTRY | Quality Blocks for Construction</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/webfonts/">
+   <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #2c3e50;
+            --secondary: #e74c3c;
+            --accent: #f39c12;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --gray: #95a5a6;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .logo-part {
+            display: inline-block;
+            position: relative;
+        }
+
+        .logo-part.ola, .logo-part.obi {
+            color: var(--accent);
+        }
+
+        .logo-part.block {
+            color: var(--light);
+        }
+
+        .logo-part.industry {
+            color: var(--secondary);
+        }
+
+        /* Navigation */
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent);
+            transition: width 0.3s;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('/Jquery/hand-made-bricks-wet-clay-mud-kept-drying-burning-process-traditional-production-india-229529075.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            animation: fadeInUp 1s ease 0.3s both;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+
+        .btn:hover {
+            background-color: #c0392b;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Products Section */
+        .section-title {
+            text-align: center;
+            margin: 60px 0 40px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+                .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            margin: 60px 0 40px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        /* Add to Cart Section */
+        .cart-section {
+            padding: 40px 0;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 60px;
+        }
+
+        .cart-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        .block-selection {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .block-card {
+            background-color: var(--light);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+
+        .block-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .block-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .block-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+
+        .block-icon i {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .block-title h3 {
+            font-size: 1.4rem;
+            color: var(--primary);
+        }
+
+        .block-title .price {
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .block-details {
+            margin-bottom: 20px;
+        }
+
+        .block-details p {
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .quantity-selector label {
+            margin-right: 10px;
+            font-weight: 500;
+        }.fa-whatsapp{
+        position: fixed;
+        right: 0;
+        bottom:50px;
+        font-size: 55px;
+        color: green;
+        background-color: white;
+         border-radius: 50%;
+         background: transparent;
+       }
+
+
+        .quantity-input {
+            width: 70px;
+            padding: 8px;
+            border: 1px solid var(--gray);
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .add-to-cart-btn {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #c0392b;
+        }
+
+        /* Cart Summary */
+        .cart-summary {
+            background-color: var(--light);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .cart-summary h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--gray);
+        }
+
+        .cart-items {
+            margin-bottom: 20px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .item-name {
+            font-weight: 500;
+        }
+
+        .item-quantity {
+            color: var(--gray);
+        }
+
+        .item-total {
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.2rem;
+            font-weight: 700;
+            padding: 15px 0;
+            border-top: 2px solid var(--gray);
+            margin-top: 10px;
+        }
+
+        .checkout-btn {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .checkout-btn:hover {
+            background-color: #e67e22;
+        }
+
+        .empty-cart {
+            text-align: center;
+            color: var(--gray);
+            padding: 20px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo {
+                margin-bottom: 15px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 15px;
+                right: 20px;
+            }
+
+            .cart-container {
+                grid-template-columns: 1fr;
+            }
+
+            .block-selection {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .block-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .block-icon {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-img {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .product-info p {
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-weight: 700;
+            color: var(--secondary);
+            font-size: 1.2rem;
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--light);
+            padding: 60px 0;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 60px 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--primary);
+            color: white;
+            padding: 60px 0;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-details {
+            margin-bottom: 30px;
+        }
+
+        .contact-details p {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-details i {
+            margin-right: 10px;
+            color: var(--accent);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .contact-form textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo {
+                margin-bottom: 15px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 15px;
+                right: 20px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="#" class="logo-text">
+                        <span class="logo-part ola">OLA</span>
+                        <span class="logo-part obi">OBI</span>
+                        <span class="logo-part block">BLOCK</span>
+                        <span class="logo-part industry">INDUSTRY</span>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Quality Blocks for Your Construction Needs</h1>
+            <p>We provide high-quality concrete blocks, bricks, and construction materials at competitive prices. Trust OLA OBI BLOCK INDUSTRY for all your building projects.</p>
+            <a href="#products" class="btn">View Our Products</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Products</h2>
+            </div>
+            <div class="products">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="/download (3).webp" alt="9 inches Blocks">
+                    </div>
+                    <div class="product-info">
+                        <h3>6 inches Blocks</h3>
+                        <p>Standard hollow blocks for walls and partitions. Available in various sizes.</p>
+                        <p class="price">From ₦950 per block</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="/OIP (1).webp" alt="6 inches Blocks">
+                    </div>
+                    <div class="product-info">
+                        <h3>9 inches Blocks</h3>
+                        <p>Durable solid blocks for foundations and load-bearing walls.</p>
+                        <p class="price">From 1100 per block</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="/OIP (2).webp" alt="Interlocking Blocks">
+                    </div>
+                    <div class="product-info">
+                        <h3>Interlocking Blocks</h3>
+                        <p>Modern interlocking blocks for faster construction with less mortar.</p>
+                        <p class="price">From ₦350 per block</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About OLA OBI BLOCK INDUSTRY</h2>
+                    <p>With over 15 years of experience in the construction materials industry, OLA OBI BLOCK INDUSTRY has established itself as a trusted provider of high-quality concrete blocks and building materials.</p>
+                    <p>We use state-of-the-art manufacturing processes and quality control measures to ensure that every block we produce meets the highest standards of durability and strength.</p>
+                    <p>Our commitment to customer satisfaction and competitive pricing has made us the preferred choice for contractors, builders, and individual homeowners across the region.</p>
+                </div>
+                <div class="about-image">
+                    <img src="/OIP.webp" alt="Our Factory">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck-loading"></i>
+                    </div>
+                    <h3>Bulk Supply</h3>
+                    <p>We supply blocks in bulk quantities for large construction projects with timely delivery.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Custom Orders</h3>
+                    <p>Need special sizes or specifications? We can manufacture blocks to meet your specific requirements.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Quantity Estimation</h3>
+                    <p>Our experts can help you estimate the quantity of blocks needed for your project.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Consultation</h3>
+                    <p>Free consultation on the best block types for your specific construction needs.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <div>
+        
+    <!-- Add to Cart Section -->
+    <section class="cart-section" id="cart">
+        <div class="container">
+            <div class="section-title">
+                <h2>Order Blocks</h2>
+                <p>Select the blocks you need and add them to your cart</p>
+            </div>
+            
+            <div class="cart-container">
+                <div class="block-selection">
+                    <!-- 6-inch Block Card -->
+                    <div class="block-card">
+                        <div class="block-header">
+                            <div class="block-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="block-title">
+                                <h3>6-Inch Hollow Block</h3>
+                                <p class="price">₦250 per block</p>
+                            </div>
+                        </div>
+                        <div class="block-details">
+                            <p><strong>Dimensions:</strong> 6" x 8" x 16"</p>
+                            <p><strong>Weight:</strong> 12 kg</p>
+                            <p><strong>Type:</strong> Hollow</p>
+                            <p>Perfect for interior walls and partitions. Lightweight yet durable.</p>
+                        </div>
+                        <div class="quantity-selector">
+                            <label for="quantity-6inch">Quantity:</label>
+                            <input type="number" id="quantity-6inch" class="quantity-input" value="1" min="1" max="1000">
+                        </div>
+                        <button class="add-to-cart-btn" data-block="6-Inch Hollow Block" data-price="250">
+                            Add to Cart
+                        </button>
+                    </div>
+                    
+                    <!-- 9-inch Block Card -->
+                    <div class="block-card">
+                        <div class="block-header">
+                            <div class="block-icon">
+                                <i class="fas fa-cubes"></i>
+                            </div>
+                            <div class="block-title">
+                                <h3>9-Inch Hollow Block</h3>
+                                <p class="price">₦350 per block</p>
+                            </div>
+                        </div>
+                        <div class="block-details">
+                            <p><strong>Dimensions:</strong> 9" x 8" x 18"</p>
+                            <p><strong>Weight:</strong> 18 kg</p>
+                            <p><strong>Type:</strong> Hollow</p>
+                            <p>Ideal for exterior walls and load-bearing structures. Excellent thermal insulation.</p>
+                        </div>
+                        <div class="quantity-selector">
+                            <label for="quantity-9inch">Quantity:</label>
+                            <input type="number" id="quantity-9inch" class="quantity-input" value="1" min="1" max="1000">
+                        </div>
+                        <button class="add-to-cart-btn" data-block="9-Inch Hollow Block" data-price="350">
+                            Add to Cart
+                        </button>
+                    </div>
+                    
+                    <!-- Solid Block Card -->
+                    <div class="block-card">
+                        <div class="block-header">
+                            <div class="block-icon">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            <div class="block-title">
+                                <h3>6-Inch Solid Block</h3>
+                                <p class="price">₦300 per block</p>
+                            </div>
+                        </div>
+                        <div class="block-details">
+                            <p><strong>Dimensions:</strong> 6" x 8" x 16"</p>
+                            <p><strong>Weight:</strong> 15 kg</p>
+                            <p><strong>Type:</strong> Solid</p>
+                            <p>High-density solid blocks for foundations and heavy-duty applications.</p>
+                        </div>
+                        <div class="quantity-selector">
+                            <label for="quantity-solid">Quantity:</label>
+                            <input type="number" id="quantity-solid" class="quantity-input" value="1" min="1" max="1000">
+                        </div>
+                        <button class="add-to-cart-btn" data-block="6-Inch Solid Block" data-price="300">
+                            Add to Cart
+                        </button>
+                    </div>
+                    
+                    <!-- Interlocking Block Card -->
+                    <div class="block-card">
+                        <div class="block-header">
+                            <div class="block-icon">
+                                <i class="fas fa-puzzle-piece"></i>
+                            </div>
+                            <div class="block-title">
+                                <h3>Interlocking Block</h3>
+                                <p class="price">₦400 per block</p>
+                            </div>
+                        </div>
+                        <div class="block-details">
+                            <p><strong>Dimensions:</strong> Custom sizes available</p>
+                            <p><strong>Weight:</strong> Varies by size</p>
+                            <p><strong>Type:</strong> Interlocking</p>
+                            <p>Modern construction solution that reduces mortar usage and construction time.</p>
+                        </div>
+                        <div class="quantity-selector">
+                            <label for="quantity-interlock">Quantity:</label>
+                            <input type="number" id="quantity-interlock" class="quantity-input" value="1" min="1" max="1000">
+                        </div>
+                        <button class="add-to-cart-btn" data-block="Interlocking Block" data-price="400">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Cart Summary -->
+                <div class="cart-summary">
+                    <h3>Your Order</h3>
+                    <div class="cart-items" id="cart-items">
+                        <div class="empty-cart" id="empty-cart">
+                            <i class="fas fa-shopping-cart" style="font-size: 2rem; margin-bottom: 10px;"></i>
+                            <p>Your cart is empty</p>
+                            <p>Add blocks to get started</p>
+                        </div>
+                    </div>
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span id="cart-total">₦0</span>
+                    </div>
+                    <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <a href="#" class="logo-text">
+                        <span class="logo-part ola">OLA</span>
+                        <span class="logo-part obi">OBI</span>
+                        <span class="logo-part block">BLOCK</span>
+                        <span class="logo-part industry">INDUSTRY</span>
+                    </a>
+                </div>
+                <div class="copyright">
+                    &copy; 2023 OLA OBI BLOCK INDUSTRY. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Initialize cart
+            let cart = [];
+            
+            // Mobile menu toggle
+            $('.mobile-menu-btn').click(function() {
+                $('nav ul').slideToggle();
+            });
+            
+            // Add to cart functionality
+            $('.add-to-cart-btn').click(function() {
+                const blockName = $(this).data('block');
+                const price = parseInt($(this).data('price'));
+                const quantityInput = $(this).siblings('.quantity-selector').find('.quantity-input');
+                const quantity = parseInt(quantityInput.val());
+                
+                if (quantity < 1) {
+                    alert('Please enter a valid quantity');
+                    return;
+                }
+                
+                // Check if item already in cart
+                const existingItemIndex = cart.findIndex(item => item.name === blockName);
+                
+                if (existingItemIndex !== -1) {
+                    // Update quantity if item exists
+                    cart[existingItemIndex].quantity += quantity;
+                } else {
+                    // Add new item to cart
+                    cart.push({
+                        name: blockName,
+                        price: price,
+                        quantity: quantity
+                    });
+                }
+                
+                // Update cart display
+                updateCartDisplay();
+                
+                // Show confirmation
+                showAddToCartMessage(blockName, quantity);
+                
+                // Reset quantity to 1
+                quantityInput.val(1);
+            });
+            
+            // Update cart display
+            function updateCartDisplay() {
+                const cartItems = $('#cart-items');
+                const emptyCart = $('#empty-cart');
+                const cartTotal = $('#cart-total');
+                
+                // Clear cart items
+                cartItems.find('.cart-item').remove();
+                
+                if (cart.length === 0) {
+                    emptyCart.show();
+                    cartTotal.text('₦0');
+                    return;
+                }
+                
+                emptyCart.hide();
+                
+                let total = 0;
+                
+                // Add each item to cart display
+                cart.forEach(item => {
+                    const itemTotal = item.price * item.quantity;
+                    total += itemTotal;
+                    
+                    const cartItem = $('<div class="cart-item"></div>');
+                    cartItem.html(`
+                        <div class="item-details">
+                            <div class="item-name">${item.name}</div>
+                            <div class="item-quantity">Qty: ${item.quantity}</div>
+                        </div>
+                        <div class="item-total">₦${itemTotal}</div>
+                    `);
+                    
+                    cartItems.append(cartItem);
+                });
+                
+                // Update total
+                cartTotal.text(`₦${total}`);
+            }
+            
+            // Show add to cart message
+            function showAddToCartMessage(blockName, quantity) {
+                // Create notification element
+                const notification = $('<div class="add-to-cart-notification"></div>');
+                notification.css({
+                    position: 'fixed',
+                    top: '20px',
+                    right: '20px',
+                    backgroundColor: '#2ecc71',
+                    color: 'white',
+                    padding: '15px 20px',
+                    borderRadius: '5px',
+                    boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
+                    zIndex: '1000',
+                    fontSize: '1rem',
+                    fontWeight: '500',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '10px'
+                });
+                
+                notification.html(`
+                    <i class="fas fa-check-circle"></i>
+                    <span>Added ${quantity} ${blockName}(s) to cart</span>
+                `);
+                
+                $('body').append(notification);
+                
+                // Animate in
+                notification.hide().fadeIn(300);
+                
+                // Remove after 3 seconds
+                setTimeout(() => {
+                    notification.fadeOut(300, function() {
+                        $(this).remove();
+                    });
+                }, 3000);
+            }
+            
+            // Checkout button
+            $('#checkout-btn').click(function() {
+                if (cart.length === 0) {
+                    alert('Your cart is empty. Please add some blocks before checking out.');
+                    return;
+                }
+                
+                // In a real application, this would redirect to a checkout page
+                // For this demo, we'll just show a confirmation
+                let orderSummary = 'Order Summary:\n\n';
+                let total = 0;
+                
+                cart.forEach(item => {
+                    const itemTotal = item.price * item.quantity;
+                    total += itemTotal;
+                    orderSummary += `${item.name} - ${item.quantity} x ₦${item.price} = ₦${itemTotal}\n`;
+                });
+                
+                orderSummary += `\nTotal: ₦${total}`;
+                
+                alert(`Thank you for your order!\n\n${orderSummary}\n\nOur sales team will contact you shortly to confirm your order and arrange delivery.`);
+                
+                // Clear cart
+                cart = [];
+                updateCartDisplay();
+            });
+            
+            // Smooth scrolling for navigation links
+            $('nav a').on('click', function(e) {
+                if (this.hash !== '') {
+                    e.preventDefault();
+                    const hash = this.hash;
+                    $('html, body').animate({
+                        scrollTop: $(hash).offset().top - 70
+                    }, 800);
+                }
+            });
+        });
+    </script>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Construction Avenue, Industrial Area</p>
+                        <p><i class="fas fa-phone"></i> +234 801 234 5678, +234 802 345 6789</p>
+                        <p><i class="fas fa-envelope"></i> info@olaobiblocks.com</p>
+                        <p><i class="fas fa-clock"></i> Mon - Sat: 8:00 AM - 6:00 PM</p>
+                    </div>
+                       </style>
+</head>
+<body>
+    <a href="https://wa.me/2348152708215?text=Hello am chatting to order blocks, my name is: " ><span class="fab fa-whatsapp fa-bounce"></span></a>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Your Phone">
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <a href="#" class="logo-text">
+                        <span class="logo-part ola">OLA</span>
+                        <span class="logo-part obi">OBI</span>
+                        <span class="logo-part block">BLOCK</span>
+                        <span class="logo-part industry">INDUSTRY</span>
+                    </a>
+                </div>
+                <div class="copyright">
+                    &copy; 2023 OLA OBI BLOCK INDUSTRY. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/Jquery/Jquery.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Mobile menu toggle
+            $('.mobile-menu-btn').click(function() {
+                $('nav ul').slideToggle();
+            });
+
+            // Smooth scrolling for navigation links
+            $('nav a, .btn').on('click', function(e) {
+                if (this.hash !== '') {
+                    e.preventDefault();
+                    const hash = this.hash;
+                    $('html, body').animate({
+                        scrollTop: $(hash).offset().top - 70
+                    }, 800);
+                }
+            });
+
+            // Logo animation on page load
+            $('.logo-part').each(function(index) {
+                $(this).css({
+                    'opacity': '0',
+                    'transform': 'translateY(-20px)'
+                }).delay(index * 200).animate({
+                    'opacity': '1',
+                    'transform': 'translateY(0)'
+                }, 800);
+            });
+
+            // Add animation to product cards on scroll
+            $(window).scroll(function() {
+                $('.product-card').each(function() {
+                    const position = $(this).offset().top;
+                    const scrollPosition = $(window).scrollTop() + $(window).height() - 100;
+                    
+                    if (position < scrollPosition) {
+                        $(this).addClass('animated');
+                    }
+                });
+            });
+
+            // Contact form submission
+            $('#contactForm').submit(function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                $(this).trigger('reset');
+            });
+
+            // Add hover effect to logo
+            $('.logo-text').hover(
+                function() {
+                    $(this).find('.logo-part').css('animation', 'bounce 0.6s');
+                },
+                function() {
+                    $(this).find('.logo-part').css('animation', '');
+                }
+            );
+        });
+    </script>
+</body>
+</html>
